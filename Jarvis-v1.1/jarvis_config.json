@@ -1,0 +1,29 @@
+{
+  "clap_threshold": 12000,
+  "clap_frequency_range": [
+    100,
+    5000
+  ],
+  "apps": [
+    {
+      "name": "VS Code",
+      "command": [
+        "code"
+      ]
+    },
+    {
+      "name": "YouTube Music",
+      "command": "start https://music.youtube.com/watch?v=9vWNauaZAgg&si=H3Hm3EjeLXt1TNUD&t=4"
+    },
+    {
+      "name": "Imagem maneira",
+      "command": "start https://tse1.mm.bing.net/th/id/OIP.8uSiY-rotp_RPXHv4sktBgHaGD?rs=1&pid=ImgDetMain&o=7&rm=3"
+    },
+    {
+      "name": "Site legal",
+      "command": "start https://www.twitch.tv"
+    }
+  ],
+  "greeting_audio": "greeting.wav",
+  "voice_command": "jarvis bora"
+}

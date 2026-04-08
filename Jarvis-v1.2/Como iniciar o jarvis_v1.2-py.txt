@@ -1,0 +1,5 @@
+Abra o arquivo, e na mesma pasta dele deve ter a pasta "venv312".
+Agora abra o terminal do arquivo e digite os seguintes comandos:
+1. & C:\Users\Pasta\Jarvis\Jarvis-v1.2\venv312\Scripts\Activate.ps1
+2. python .\jarvis_v1.2.py
+Após isso, os comandos aparecerão como "(venv312) PS C:\Users\Pasta\Jarvis>". Isso indica que está funcionando!

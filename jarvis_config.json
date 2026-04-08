@@ -1,0 +1,15 @@
+{
+  "clap_threshold": 12000,
+  "voice_command": "jarvis bora",
+  "apps": [
+    {
+      "name": "VS Code",
+      "command": "code"
+    },
+    {
+      "name": "YouTube Music",
+      "command": "start https://music.youtube.com"
+    }
+  ],
+  "greeting_audio": "greeting.wav"
+}
